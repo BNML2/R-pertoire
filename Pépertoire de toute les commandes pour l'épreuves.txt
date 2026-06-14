@@ -1,0 +1,36 @@
+Dans le cmd.
+liens de l'installations de composer: https://getcomposer.org/Composer-Setup.exe 
+commande pour composer : ( "composer --version" , "composer self-update")
+
+
+Création du projet commande : "composer create-project symfony/skeleton:"6.4.*" mesvoyages"
+
+
+connection via l'applicationweb : "composer require webapp"
+
+
+
+
+
+
+Depuis DOCTRINE avec orm (migrations)
+commande pour migrer des ajouts ou modifications depuis la BDD
+php bin/console make:migration
+commande qui pousser le fichier migration dans la BDD pour migration.
+php bin/console doctrine:migrations:migrate
+
+
+serveur mail (local)
+liens du serveur mail : "https://nodejs.org/fr/"
+
+commande pour installer le serveur : "npm install -g maildev"
+
+Dans url : "localhost:1080" puisqu'il correspond au port consernée 
+
+liens du site en question des ressources commandes : https://symfony.com/doc/6.4/mailer.html
+
+
+
+
+
+
